@@ -1,0 +1,1 @@
+zap.bat -daemon -port 8080 -host localhost -config api.key=%ZAP_API_KEY%
